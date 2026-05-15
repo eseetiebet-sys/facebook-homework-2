@@ -1,0 +1,61 @@
+
+.main{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 90vh;
+}
+
+.img1 {
+    width: 40px;
+}
+
+input[type=text]{
+    padding: 15px;
+    width: 500px;
+    border-radius: 15px;
+      box-sizing: border-box;
+      border-color: grey;
+      border: none;
+      border: 1px solid gray;
+}
+
+input[type=password]{
+    padding: 15px;
+    width: 500px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border-color: grey;
+    border: none;
+      border: 1px solid gray;
+}
+
+input[type=submit]{
+    padding: 15px;
+    width: 500px;
+    border-radius: 26px;
+    border: none;
+    background-color: blue;
+    color: white;
+      box-sizing: border-box;
+}
+
+button{
+    padding: 15px;
+    width: 500px;
+    border-radius: 26px;
+    color: blue;
+    border-color: blue;
+    background-color: transparent;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    padding-left: 200px;
+}
+
+.img2{
+    width: 100px;
+    margin-left: 200px;
+}
